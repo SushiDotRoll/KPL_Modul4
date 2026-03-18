@@ -3,8 +3,12 @@
   "WorkspaceRootPath": "C:\\Users\\Lenovo\\Documents\\Matkul_KPL\\modul4_103082400030\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{FD1375D5-3277-4A6A-8706-B127EA0ED0A2}|modul4_103082400030\\modul4_103082400030.csproj|c:\\users\\lenovo\\documents\\matkul_kpl\\modul4_103082400030\\modul4_103082400030\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{FD1375D5-3277-4A6A-8706-B127EA0ED0A2}|modul4_103082400030\\modul4_103082400030.csproj|solutionrelative:modul4_103082400030\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A1B2BCC5-08A3-490A-F423-F6E8A78FF379}|modul4_103082400030\\modul4_103082400030.csproj|c:\\users\\lenovo\\documents\\matkul_kpl\\modul4_103082400030\\modul4_103082400030\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2BCC5-08A3-490A-F423-F6E8A78FF379}|modul4_103082400030\\modul4_103082400030.csproj|solutionrelative:modul4_103082400030\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2BCC5-08A3-490A-F423-F6E8A78FF379}|modul4_103082400030\\modul4_103082400030.csproj|c:\\users\\lenovo\\documents\\matkul_kpl\\modul4_103082400030\\modul4_103082400030\\kodebuah.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2BCC5-08A3-490A-F423-F6E8A78FF379}|modul4_103082400030\\modul4_103082400030.csproj|solutionrelative:modul4_103082400030\\kodebuah.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -28,17 +32,30 @@
         },
         {
           "DockedWidth": 192,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 1,
           "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "KodeBuah.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Documents\\Matkul_KPL\\modul4_103082400030\\modul4_103082400030\\KodeBuah.cs",
+              "RelativeDocumentMoniker": "modul4_103082400030\\KodeBuah.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Documents\\Matkul_KPL\\modul4_103082400030\\modul4_103082400030\\KodeBuah.cs*",
+              "RelativeToolTip": "modul4_103082400030\\KodeBuah.cs*",
+              "ViewState": "AgIAAD0AAAAAAAAAAAAwwD8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T02:45:18.008Z",
+              "EditorCaption": ""
+            },
             {
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\Lenovo\\Documents\\Matkul_KPL\\modul4_103082400030\\modul4_103082400030\\Program.cs",
               "RelativeDocumentMoniker": "modul4_103082400030\\Program.cs",
-              "ToolTip": "C:\\Users\\Lenovo\\Documents\\Matkul_KPL\\modul4_103082400030\\modul4_103082400030\\Program.cs",
-              "RelativeToolTip": "modul4_103082400030\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ToolTip": "C:\\Users\\Lenovo\\Documents\\Matkul_KPL\\modul4_103082400030\\modul4_103082400030\\Program.cs*",
+              "RelativeToolTip": "modul4_103082400030\\Program.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-03-18T02:13:50.336Z",
               "EditorCaption": ""
