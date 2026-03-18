@@ -7,6 +7,10 @@
       "RelativeMoniker": "D:0:0:{A1B2BCC5-08A3-490A-F423-F6E8A78FF379}|modul4_103082400030\\modul4_103082400030.csproj|solutionrelative:modul4_103082400030\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{A1B2BCC5-08A3-490A-F423-F6E8A78FF379}|modul4_103082400030\\modul4_103082400030.csproj|c:\\users\\lenovo\\documents\\matkul_kpl\\modul4_103082400030\\modul4_103082400030\\posisikaraktergame.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2BCC5-08A3-490A-F423-F6E8A78FF379}|modul4_103082400030\\modul4_103082400030.csproj|solutionrelative:modul4_103082400030\\posisikaraktergame.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{A1B2BCC5-08A3-490A-F423-F6E8A78FF379}|modul4_103082400030\\modul4_103082400030.csproj|c:\\users\\lenovo\\documents\\matkul_kpl\\modul4_103082400030\\modul4_103082400030\\kodebuah.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{A1B2BCC5-08A3-490A-F423-F6E8A78FF379}|modul4_103082400030\\modul4_103082400030.csproj|solutionrelative:modul4_103082400030\\kodebuah.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
@@ -32,20 +36,35 @@
         },
         {
           "DockedWidth": 192,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 3,
           "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
             {
               "$type": "Document",
               "DocumentIndex": 1,
+              "Title": "PosisiKarakterGame.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Documents\\Matkul_KPL\\modul4_103082400030\\modul4_103082400030\\PosisiKarakterGame.cs",
+              "RelativeDocumentMoniker": "modul4_103082400030\\PosisiKarakterGame.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Documents\\Matkul_KPL\\modul4_103082400030\\modul4_103082400030\\PosisiKarakterGame.cs",
+              "RelativeToolTip": "modul4_103082400030\\PosisiKarakterGame.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAgwFsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T03:09:27.869Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
               "Title": "KodeBuah.cs",
               "DocumentMoniker": "C:\\Users\\Lenovo\\Documents\\Matkul_KPL\\modul4_103082400030\\modul4_103082400030\\KodeBuah.cs",
               "RelativeDocumentMoniker": "modul4_103082400030\\KodeBuah.cs",
-              "ToolTip": "C:\\Users\\Lenovo\\Documents\\Matkul_KPL\\modul4_103082400030\\modul4_103082400030\\KodeBuah.cs*",
-              "RelativeToolTip": "modul4_103082400030\\KodeBuah.cs*",
-              "ViewState": "AgIAAD0AAAAAAAAAAAAwwD8AAAAAAAAAAAAAAA==",
+              "ToolTip": "C:\\Users\\Lenovo\\Documents\\Matkul_KPL\\modul4_103082400030\\modul4_103082400030\\KodeBuah.cs",
+              "RelativeToolTip": "modul4_103082400030\\KodeBuah.cs",
+              "ViewState": "AgIAADQAAAAAAAAAAAAuwE8AAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-18T02:45:18.008Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-18T02:45:18.008Z"
             },
             {
               "$type": "Document",
@@ -53,16 +72,12 @@
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\Lenovo\\Documents\\Matkul_KPL\\modul4_103082400030\\modul4_103082400030\\Program.cs",
               "RelativeDocumentMoniker": "modul4_103082400030\\Program.cs",
-              "ToolTip": "C:\\Users\\Lenovo\\Documents\\Matkul_KPL\\modul4_103082400030\\modul4_103082400030\\Program.cs*",
-              "RelativeToolTip": "modul4_103082400030\\Program.cs*",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "ToolTip": "C:\\Users\\Lenovo\\Documents\\Matkul_KPL\\modul4_103082400030\\modul4_103082400030\\Program.cs",
+              "RelativeToolTip": "modul4_103082400030\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-03-18T02:13:50.336Z",
               "EditorCaption": ""
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
             }
           ]
         }
